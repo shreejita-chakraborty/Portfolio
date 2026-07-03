@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<link>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+
+</head>
+<body>
+    </form>
+    <header>
+        <nav>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contactme">Contact Me</a></li>
+        </nav>
+        <i id ="menu-icon" class="fa-solid fa-bars"></i>
+    </header>
+    <section id="about" class="about">
+        <div class="image">
+            <img src="image.jpg" alt="pfp">
+            <div class="aboutme">
+                <div class="text">
+                    <h3> Hi! I'm</h3>
+                    <h1>Shreejita </h1>
+                    <h3>an aspiring</h3>
+                    <span>Frontend developer</span>
+                </div>
+                <div class="buttons">
+                    <button id="download-cv" class="button">Download CV <i class="fa-solid fa-download"></i></button>
+                    <button id="reach-out" class="button">Reach out  <i class="fa-solid fa-comment-dots"></i></button>
+                </div>
+                <div class="socials">
+                    <!-- <a href="https://www.linkedin.com/in/shreejita-chakraborty-078063390/" target="_blank" <i class="fa-brands fa-linkedin"></i> </a> -->
+                      <!-- <i class="fa-brands fa-linkedin"></i> -->
+                      <a href="https://www.linkedin.com/in/shreejita-chakraborty-078063390/" target="_blank"> <i class="fa-brands fa-linkedin"></i>
+                      </a>
+                      <a href="https://wa.me/919899608255" target="_blank"> <i class="fa-brands fa-whatsapp"></i>
+                      </a>
+                    <!-- <i class="fa-brands fa-whatsapp"></i> -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section   id ="education" class="education-section">
+        <h2 class="title"> Education <i class="fa-solid fa-graduation-cap"></i></h2>
+        <div class="grids">
+            <div class="card">
+                <img src="x.png" alt="x image">
+                <div class="dates"><i class="fa-solid fa-calendar"> 2010-2023</i></div>
+                <h2 class="school">Holy Child School</h2>
+                <span class="class">Class X (ICSE) </span>
+                <h3 class="grade">Grade: 91.6% (CS) </h3>
+
+            </div>
+            <div class="card">
+                <img src="xii.png" alt="xii image">
+                <div class="dates"><i class="fa-solid fa-calendar"> 2023-2025</i></div>
+                <h2 class="school">D.A.V. Public School</h2>
+                <span class="class">Class XII (CBSE)</span>
+                <h3 class="grade">Grade: 91.2% (PCM + CS) </h3>
+            </div>
+            <div class="card">
+                <img src="dronacharya.jpg" alt="clg image">
+                <div class="dates"><i class="fa-solid fa-calendar"> 2025-2029 </i></div>
+                <h2 class="school">Dronacharya Group of Institutions</h2>
+                <span class="class">Second Year student</span>
+                <p class="grade">B.Tech CSE</p>
+            </div>
+        </div>
+    </section>
+    <section id="skills" class="skills-section">
+        <h2 class="title">Skills <i class="fa-solid fa-code"></i></h2>
+        <div class="skill-set">
+            <div class="skill">  <i class="fa-brands fa-html5"></i>HTML5</div>
+            <div class="skill"> 
+                <i class="fa-brands fa-css3-alt"></i>CSS
+            </div>
+            <div class="skill"> 
+                <i class="fa-brands fa-js "></i>JAVASCRIPT
+            </div>
+            <div class="skill">
+                <i class="fa-brands fa-java"></i>JAVA
+            </div>
+            <div class="skill">
+                <i class="fa-brands fa-python"></i>PYTHON
+            </div>
+            <div class="skill">
+                <i class="fa-brands fa-git-alt"></i>GIT
+            </div>
+        </div>
+    </section>
+    <section id="contactme" class="contact">
+        <div class="input">
+            <h2 class="title">Contact Me <i class="fa-solid fa-envelope"></i></h2>
+            <div class="form">
+                <form action="https://formspree.io/f/mykqlwye" method="POST">
+                <label for="fullname">Full Name</label>
+                <input id="fullname" type="text" name="Full Name" placeholder="ex: Jane Doe" required>
+
+                <label for="email">Email</label>
+                <input id="email" type="email" name="Email" placeholder="ex: 123@gmail.com" required>
+                <button class="submit" type="submit">Submit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <ul>
+            <li>
+                <a href="#about" >About</a>
+            </li>
+            <li>
+                <a href="#education" >Education</a>
+            </li>
+            <li>
+                <a href="#skills" >Skill</a>
+            </li>
+            <li>
+                <a href="#contactme" >Contact Me</a>
+            </li>
+        </ul>
+        <p class="copyright"><i class="fa-regular fa-copyright"></i> All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"> </script>
+</body>
+</html>
